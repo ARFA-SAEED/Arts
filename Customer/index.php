@@ -665,9 +665,9 @@ if (!empty($_SESSION['cart'])) {
 
 
     <?php
-
     include("./footer.php");
     ?>
+
     <script src="./Customer_theme/assets/js/ajax.mail.js"></script>
     <!--<< All JS Plugins >>-->
     <script src="./Customer_theme/assets/js/jquery-3.7.1.min.js"></script>
